@@ -2,7 +2,7 @@
 
 The past has seen a significant increase in undue and fraudulent refunds claimed and paid out. These refunds paid negatively impacted the fiscus and resulted in the South African Revenue Service (‘SARS’) needing to take more action to ensure valid refunds are paid out. 
 
-Fraudulent [VAT refunds](https://latitaafrica.com/more_services.php?id=6) claimed 
+Fraudulent [VAT Refunds](https://latitaafrica.com/more_services.php?id=6)
 
 Many syndicates were formed and registered a companies with VAT reference numbers and these companies were used to file incorrect [VAT refund](https://latitaafrica.com/more_services.php?id=6) declarations to SARS and these refunds were sometime subject to verification or even auto released by the system. On the refunds flagged for verification, SARS will then be provided with the relevant ‘incorrect’ supporting documents and these will be reviewed, and refund will be released accordingly.  
 
